@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Prediction Result</title>
+    <style>
+        /* Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+            background-image: url('/static/result-page.gif'); /* Add your image path here */
+            background-size: cover; /* Ensures the image covers the entire screen */
+            background-position: center center; /* Centers the image */
+            background-attachment: fixed; 
+        }
+        .container {
+            width: 80%;
+            max-width: 1500px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            display: flex;
+        }
+        .left {
+            width: 50%;
+            margin-right: 20px;
+        }
+        .right {
+            width: 50%;
+        }
+        h1 {
+            text-align: center;
+            color: #34495e;
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 16px;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        .result-box {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            
+        }
+        .result-box h3 {
+            color: #2980b9;
+        }
+        button {
+            background-color: #3498db;
+            color: #fff;
+            font-size: 18px;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.3s;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            
+            max-width: 100%;  /* Ensure the image doesn't overflow its container */
+            height: 100%;  /* Maintain aspect ratio */
+            border-radius: 6px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            width: 100%;  /* Set width to a specific percentage (e.g., 80% of the container) */
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Left section for image -->
+        <div class="left">
+            <img id="event-image" src="" alt="Event Image">
+        </div>
+
+        <!-- Right section for event details -->
+        <div class="right">
+            <h1>Event Prediction Result</h1>
+            <div class="result-box">
+                <p><strong>Year:</strong> {{ year }}</p>
+                <p><strong>Month:</strong> {{ month }}</p>
+                <p><strong>Day:</strong> {{ day }}</p>
+                <p><strong>Predicted Event Type:</strong> {{ predicted_event_type }}</p>
+                <p><strong>Predicted Intensity:</strong> {{ predicted_intensity }}</p>
+                <p><strong>Predicted Location:</strong> {{ predicted_location }}</p>
+            </div>
+            <div id="event-info"></div>
+            <button onclick="window.history.back();">Go Back</button>
+        </div>
+    </div>
+
+    <script>
+        // Event-specific details
+
+        const eventDetails = {
+            "Solar_Eclipse": {
+                image: "/static/solar-eclipse.gif",
+                info: "A solar eclipse occurs when the Moon passes between Earth and the Sun, thereby obscuring the view of the Sun from a small part of Earth, totally or partially. Such an alignment occurs approximately every six months, during the eclipse season in its new moon phase, when the Moon's orbital plane is closest to the plane of Earth's orbit.In a total eclipse, the disk of the Sun is fully obscured by the Moon. "
+            },
+            "Meteor_Shower": {
+                image: "/static/meteor-shower.gif",
+                info: "A meteor shower is a celestial event in which a number of meteors are observed to radiate, or originate, from one point in the night sky. These meteors are caused by streams of cosmic debris called meteoroids entering Earth's atmosphere at extremely high speeds on parallel trajectories. Most meteors are smaller than a grain of sand, so almost all of them disintegrate and never hit the Earth's surface. Very intense or unusual meteor showers are known as meteor outbursts and meteor storms, which produce at least 1,000 meteors an hour, most notably from the Leonids."
+            },
+            "Full_Moon": {
+                image: "/static/full-moon.gif",
+                info: "The full moon is the lunar phase when the Moon appears fully illuminated from Earth's perspective. This occurs when Earth is located between the Sun and the Moon (when the ecliptic longitudes of the Sun and Moon differ by 180°).This means that the lunar hemisphere facing Earth—the near side—is completely sunlit and appears as an approximately circular disk. The full moon occurs roughly once a month.The time interval between a full moon and the next repetition of the same phase, a synodic month, averages about 29.53 days."
+            },
+            "New_Moon": {
+                image: "/static/new-moon.gif",
+                info: "In astronomy, the new moon is the first lunar phase, when the Moon and Sun have the same ecliptic longitude. At this phase, the lunar disk is not visible to the naked eye, except when it is silhouetted against the Sun during a solar eclipse.The original meaning of the term 'new moon', which is still sometimes used in calendrical, non-astronomical contexts, is the first visible crescent of the Moon after conjunction with the Sun."
+            },
+            "Lunar_Eclipse": {
+                image: "/static/lunar-eclipse.gif",
+                info: "A lunar eclipse is an astronomical event that occurs when the Moon moves into the Earth's shadow, causing the Moon to be darkened.[1] Such an alignment occurs during an eclipse season, approximately every six months, during the full moon phase, when the Moon's orbital plane is closest to the plane of the Earth's orbit.This can occur only when the Sun, Earth, and Moon are exactly or very closely aligned (in syzygy) with Earth between the other two, which can happen only on the night of a full moon when the Moon is near either lunar node."
+            },
+            "Planet_Alignment": {
+                image: "/static/planet-align.gif",
+                info: "A planetary alignment is a celestial event that occurs when multiple planets appear close together in the sky from Earth's perspective. This happens when the orbits of several planets bring them to the same side of the Sun at the same time. "
+            }
+        };
+
+        // Dynamically set the image and information
+        const predictedEvent = "{{ predicted_event_type }}";
+        const eventImage = document.getElementById('event-image');
+        const eventInfo = document.getElementById('event-info');
+
+        if (eventDetails[predictedEvent]) {
+            eventImage.src = eventDetails[predictedEvent].image;
+            eventInfo.innerHTML = `<p>${eventDetails[predictedEvent].info}</p>`;
+        } else {
+            eventImage.alt = "No image available";
+            eventInfo.innerHTML = "<p>Additional details about this event are not available.</p>";
+        }
+    </script>
+</body>
+</html>

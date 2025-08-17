@@ -1,0 +1,107 @@
+Year,Month,Day,Lunar_Position,Solar_Position,Event_Type,Event_Intensity,Visible_Location
+2024,1,21,0.0,120.5,Full_Moon,-,Worldwide
+2024,1,2,1.2,121.1,No_Event,-,No_Visibility
+2024,1,3,2.0,122.0,No_Event,-,No_Visibility
+2024,1,4,3.0,123.0,No_Event,-,No_Visibility
+2024,4,22,14.0,90.0,Meteor_Shower,High,Northern Hemisphere
+2024,6,15,8.7,85.4,Lunar_Eclipse,Partial,Asia
+2024,10,14,5.6,95.2,Solar_Eclipse,Total,South America
+2024,11,17,2.5,100.1,New_Moon,-,Worldwide
+2025,3,13,10.4,78.2,Planet_Alignment,Moderate,Worldwide
+2025,7,29,15.5,88.8,Meteor_Shower,Moderate,Southern Hemisphere
+2025,12,4,3.3,110.0,Lunar_Eclipse,Total,North America
+2026,5,10,6.5,120.0,Solar_Eclipse,Partial,Africa
+2026,9,8,8.9,105.6,Planet_Alignment,High,Worldwide
+2026,12,13,12.3,85.1,Meteor_Shower,Low,Worldwide
+2027,2,27,9.0,102.3,Lunar_Eclipse,Total,Asia
+2027,8,15,2.2,87.4,Solar_Eclipse,Partial,North America
+2027,11,18,7.5,110.8,Full_Moon,-,Worldwide
+2028,4,23,12.8,92.1,Meteor_Shower,High,Europe
+2028,6,17,11.5,77.2,Planet_Alignment,Moderate,Worldwide
+2028,9,12,6.0,103.5,Solar_Eclipse,Total,South America
+2028,12,14,3.9,97.0,New_Moon,-,Worldwide
+2029,3,5,13.7,115.0,Meteor_Shower,Low,Northern Hemisphere
+2029,7,31,0.8,89.7,Full_Moon,-,Worldwide
+2029,10,7,5.3,94.9,Planet_Alignment,High,Worldwide
+2029,11,24,8.1,99.5,Lunar_Eclipse,Partial,Africa
+2030,5,9,10.9,76.4,Solar_Eclipse,Partial,Asia
+2030,8,21,15.7,84.2,Meteor_Shower,Moderate,Worldwide
+2030,10,31,4.4,102.8,Full_Moon,-,Worldwide
+2031,1,6,7.0,105.5,Meteor_Shower,Low,Southern Hemisphere
+2031,2,14,9.2,110.2,Lunar_Eclipse,Partial,North America
+2031,3,23,2.5,90.4,Planet_Alignment,High,Worldwide
+2031,6,12,11.1,79.8,Solar_Eclipse,Total,Africa
+2031,9,19,3.4,101.3,Full_Moon,-,Worldwide
+2032,4,1,5.5,88.2,Meteor_Shower,Moderate,Europe
+2032,5,15,13.6,76.9,Planet_Alignment,High,Worldwide
+2032,8,3,0.7,104.7,Solar_Eclipse,Partial,Asia
+2032,10,29,6.6,95.1,New_Moon,-,Worldwide
+2033,7,10,12.4,90.8,Lunar_Eclipse,Total,South America
+2033,9,21,4.5,85.9,Meteor_Shower,High,Northern Hemisphere
+2033,12,5,10.3,109.5,Planet_Alignment,Moderate,Worldwide
+2034,2,25,7.9,115.2,Solar_Eclipse,Total,Africa
+2034,5,18,6.0,98.7,Full_Moon,-,Worldwide
+2034,7,24,15.6,84.1,Lunar_Eclipse,Partial,Asia
+2034,11,6,2.1,110.5,Meteor_Shower,Low,Southern Hemisphere
+2035,3,19,8.4,94.3,Planet_Alignment,High,Worldwide
+2035,6,30,9.8,102.9,Full_Moon,-,Worldwide
+2035,9,15,3.7,87.5,Solar_Eclipse,Partial,Europe
+2036,4,14,12.0,99.3,New_Moon,-,Worldwide
+2036,8,5,14.2,110.7,Meteor_Shower,Moderate,Northern Hemisphere
+2036,12,20,1.6,95.8,Planet_Alignment,High,Worldwide
+2036,2,17,9.5,88.0,Lunar_Eclipse,Partial,Asia
+2036,7,29,13.7,75.3,Meteor_Shower,Moderate,Worldwide
+2037,3,11,5.8,90.1,Solar_Eclipse,Total,North America
+2037,9,4,2.0,120.0,Planet_Alignment,High,Worldwide
+2037,11,26,10.4,95.6,Full_Moon,-,Worldwide
+2038,5,13,14.3,101.5,Meteor_Shower,High,Europe
+2038,8,17,3.2,82.4,Solar_Eclipse,Partial,Asia
+2038,12,10,6.1,110.3,Lunar_Eclipse,Total,South America
+2039,1,7,1.3,92.7,New_Moon,-,Worldwide
+2039,4,30,11.5,104.2,Planet_Alignment,Moderate,Worldwide
+2039,6,25,7.8,108.9,Meteor_Shower,Low,Northern Hemisphere
+2039,10,13,4.6,85.7,Solar_Eclipse,Total,Africa
+2040,3,15,9.9,100.8,Lunar_Eclipse,Partial,North America
+2040,7,27,8.5,76.6,Planet_Alignment,High,Worldwide
+2040,9,20,2.9,90.5,Full_Moon,-,Worldwide
+2041,2,2,13.4,105.0,Meteor_Shower,Moderate,Europe
+2041,5,5,4.3,93.6,Solar_Eclipse,Partial,South America
+2041,11,18,6.6,115.4,Lunar_Eclipse,Total,Asia
+2042,1,30,12.2,85.3,New_Moon,-,Worldwide
+2042,8,14,3.9,102.7,Planet_Alignment,High,Worldwide
+2042,10,7,11.7,110.2,Meteor_Shower,Low,Southern Hemisphere
+2043,4,23,10.1,97.8,Full_Moon,-,Worldwide
+2043,7,6,6.2,78.5,Solar_Eclipse,Total,North America
+2043,9,28,15.1,100.3,Lunar_Eclipse,Partial,Asia
+2044,2,14,8.3,110.6,Meteor_Shower,High,Northern Hemisphere
+2044,6,22,13.0,83.7,Planet_Alignment,Moderate,Worldwide
+2044,11,9,2.6,104.9,Full_Moon,-,Worldwide
+2045,3,27,7.1,89.3,Solar_Eclipse,Partial,Europe
+2045,8,11,14.9,120.4,Lunar_Eclipse,Total,Africa
+2045,10,1,5.0,94.2,Meteor_Shower,Low,Worldwide
+2046,5,15,9.6,110.0,Planet_Alignment,High,Worldwide
+2046,12,30,11.9,99.1,New_Moon,-,Worldwide
+2047,4,19,1.4,86.3,Full_Moon,-,Worldwide
+2047,6,8,12.8,108.4,Lunar_Eclipse,Partial,South America
+2047,11,12,3.5,82.5,Meteor_Shower,Moderate,Asia
+2048,7,4,8.7,105.7,Solar_Eclipse,Total,North America
+2048,9,15,5.9,98.9,Planet_Alignment,High,Worldwide
+2048,12,3,15.4,90.6,Full_Moon,-,Worldwide
+2049,2,20,2.3,104.8,Meteor_Shower,High,Europe
+2049,6,14,9.7,110.1,Lunar_Eclipse,Partial,Northern Hemisphere
+2049,9,19,14.0,89.5,New_Moon,-,Worldwide
+2050,3,11,10.6,98.0,Planet_Alignment,Moderate,Worldwide
+2050,5,22,7.3,100.4,Solar_Eclipse,Total,Africa
+2050,11,4,6.8,110.7,Lunar_Eclipse,Partial,Asia
+2051,4,29,3.1,85.7,Full_Moon,-,Worldwide
+2051,7,18,13.3,104.5,Meteor_Shower,Moderate,South America
+2051,10,25,4.8,95.2,Planet_Alignment,High,Worldwide
+2052,1,9,5.7,110.3,Solar_Eclipse,Partial,Europe
+2052,6,16,11.2,77.5,New_Moon,-,Worldwide
+2052,9,13,8.2,92.9,Lunar_Eclipse,Total,North America
+2053,2,18,1.5,99.6,Planet_Alignment,Moderate,Worldwide
+2053,8,3,12.5,85.4,Full_Moon,-,Worldwide
+2053,11,30,9.0,109.0,Meteor_Shower,Low,Southern Hemisphere
+2054,4,27,14.6,80.8,Solar_Eclipse,Total,Asia
+2054,6,20,6.3,107.6,Lunar_Eclipse,Partial,Worldwide
+2054,9,5,3.8,120.2,New_Moon,-,Worldwide
